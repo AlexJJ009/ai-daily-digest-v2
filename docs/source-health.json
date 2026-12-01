@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T00:20:14.136Z",
+  "generatedAt": "2026-12-01T00:25:05.731Z",
   "configuredSources": 92,
   "activeSources": 92,
   "deprecatedSources": 0,
-  "successfulSources": 86,
-  "failedSources": 6,
-  "coverageRatio": 0.9347826086956522,
-  "recentArticles": 28,
+  "successfulSources": 87,
+  "failedSources": 5,
+  "coverageRatio": 0.9456521739130435,
+  "recentArticles": 27,
   "thresholds": {
     "minimumCoverageRatio": 0.5,
     "minimumRecentArticles": 3
@@ -246,7 +246,7 @@
       "name": "evanhahn.com",
       "registryStatus": "active",
       "health": "healthy",
-      "articleCount": 7,
+      "articleCount": 8,
       "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
@@ -510,7 +510,7 @@
       "name": "berthub.eu",
       "registryStatus": "active",
       "health": "healthy",
-      "articleCount": 382,
+      "articleCount": 383,
       "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
@@ -670,10 +670,9 @@
       "sourceId": "chiark-greenend-org-uk-sgtatham-82",
       "name": "chiark.greenend.org.uk/~sgtatham",
       "registryStatus": "active",
-      "health": "failed",
-      "articleCount": 0,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
-      "error": "timeout"
+      "health": "healthy",
+      "articleCount": 30,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
       "sourceId": "grantslatton-com-83",
