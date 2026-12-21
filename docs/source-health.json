@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:16:29.616Z",
+  "generatedAt": "2026-12-21T00:16:53.196Z",
   "configuredSources": 92,
   "activeSources": 92,
   "deprecatedSources": 0,
-  "successfulSources": 84,
-  "failedSources": 8,
-  "coverageRatio": 0.9130434782608695,
-  "recentArticles": 33,
+  "successfulSources": 83,
+  "failedSources": 9,
+  "coverageRatio": 0.9021739130434783,
+  "recentArticles": 23,
   "thresholds": {
     "minimumCoverageRatio": 0.5,
     "minimumRecentArticles": 3
@@ -343,9 +343,10 @@
       "sourceId": "dwarkesh-com-41",
       "name": "dwarkesh.com",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 20,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
     },
     {
       "sourceId": "borretti-me-42",
@@ -480,7 +481,7 @@
       "name": "oldvcr.blogspot.com",
       "registryStatus": "active",
       "health": "healthy",
-      "articleCount": 21,
+      "articleCount": 22,
       "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
