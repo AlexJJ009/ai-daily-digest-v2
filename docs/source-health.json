@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T00:17:56.515Z",
+  "generatedAt": "2026-12-28T00:18:00.991Z",
   "configuredSources": 92,
   "activeSources": 92,
   "deprecatedSources": 0,
-  "successfulSources": 84,
-  "failedSources": 8,
-  "coverageRatio": 0.9130434782608695,
-  "recentArticles": 14,
+  "successfulSources": 83,
+  "failedSources": 9,
+  "coverageRatio": 0.9021739130434783,
+  "recentArticles": 20,
   "thresholds": {
     "minimumCoverageRatio": 0.5,
     "minimumRecentArticles": 3
@@ -98,18 +98,18 @@
       "sourceId": "shkspr-mobi-11",
       "name": "shkspr.mobi",
       "registryStatus": "active",
-      "health": "failed",
-      "articleCount": 0,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
-      "error": "HTTP 415"
+      "health": "healthy",
+      "articleCount": 20,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
       "sourceId": "lcamtuf-substack-com-12",
       "name": "lcamtuf.substack.com",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 20,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "HTTP 403"
     },
     {
       "sourceId": "mitchellh-com-13",
@@ -181,9 +181,10 @@
       "sourceId": "garymarcus-substack-com-21",
       "name": "garymarcus.substack.com",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 20,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "HTTP 403"
     },
     {
       "sourceId": "rachelbythebay-com-22",
@@ -319,7 +320,7 @@
       "name": "susam.net",
       "registryStatus": "active",
       "health": "healthy",
-      "articleCount": 11,
+      "articleCount": 12,
       "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
@@ -398,10 +399,9 @@
       "sourceId": "filfre-net-48",
       "name": "filfre.net",
       "registryStatus": "active",
-      "health": "failed",
-      "articleCount": 0,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
-      "error": "timeout"
+      "health": "healthy",
+      "articleCount": 10,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
       "sourceId": "blog-jim-nielsen-com-49",
@@ -503,9 +503,10 @@
       "sourceId": "gwern-net-61",
       "name": "gwern.net",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 14,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "HTTP 403"
     },
     {
       "sourceId": "berthub-eu-62",
@@ -543,10 +544,9 @@
       "sourceId": "beej-us-66",
       "name": "beej.us",
       "registryStatus": "active",
-      "health": "failed",
-      "articleCount": 0,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
-      "error": "timeout"
+      "health": "healthy",
+      "articleCount": 45,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
       "sourceId": "hey-paris-67",
@@ -584,9 +584,10 @@
       "sourceId": "worksonmymachine-substack-com-71",
       "name": "worksonmymachine.substack.com",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 20,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "HTTP 403"
     },
     {
       "sourceId": "philiplaine-com-72",
@@ -672,9 +673,10 @@
       "sourceId": "chiark-greenend-org-uk-sgtatham-82",
       "name": "chiark.greenend.org.uk/~sgtatham",
       "registryStatus": "active",
-      "health": "healthy",
-      "articleCount": 30,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
+      "health": "failed",
+      "articleCount": 0,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
+      "error": "timeout"
     },
     {
       "sourceId": "grantslatton-com-83",
@@ -704,10 +706,9 @@
       "sourceId": "aresluna-org-86",
       "name": "aresluna.org",
       "registryStatus": "active",
-      "health": "failed",
-      "articleCount": 0,
-      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check.",
-      "error": "HTTP 429"
+      "health": "healthy",
+      "articleCount": 20,
+      "reason": "Imported from the upstream Karpathy HN Popularity Contest 2025 registry; continuously audited by the V2 health check."
     },
     {
       "sourceId": "michael-stapelberg-ch-87",
